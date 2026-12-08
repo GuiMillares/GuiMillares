@@ -1,0 +1,31 @@
+name: Pac-Man das contribuições
+
+on:
+  schedule:
+    - cron: "40 9 * * *" # todo dia, 6h40 em Brasília
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: [".github/workflows/pacman.yml"]
+
+jobs:
+  gerar:
+    permissions:
+      contents: write
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - name: Gerar o SVG do Pac-Man
+        uses: abozanona/pacman-contribution-graph@v5.0.0
+        with:
+          github_user_name: ${{ github.repository_owner }}
+          games: pacman
+
+      # Publica na branch output, que guarda só as imagens geradas.
+      - name: Publicar na branch output
+        uses: crazy-max/ghaction-github-pages@v3.1.0
+        with:
+          target_branch: output
+          build_dir: dist
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}

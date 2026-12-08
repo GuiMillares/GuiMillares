@@ -2,7 +2,7 @@ name: Atualizar o perfil
 
 on:
   schedule:
-    - cron: "17 * * * *" # de hora em hora
+    - cron: "17 9 * * *" # todo dia, 6h17 em Brasília
   workflow_dispatch:
   push:
     branches: [main]
@@ -22,7 +22,7 @@ jobs:
     steps:
       - uses: actions/checkout@v4
 
-      - name: Ler as rádios e o laboratório
+      - name: Ler o relatório mais recente do laboratório
         run: python3 scripts/atualizar.py
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
@@ -35,5 +35,5 @@ jobs:
           fi
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git commit -am "Leitura das $(TZ=America/Sao_Paulo date +%Hh%M)"
+          git commit -am "Relatório mais recente do laboratório"
           git push
