@@ -7,8 +7,8 @@
 
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=ts,react,astro,tailwind,firebase,kotlin,py,docker,ubuntu,grafana,prometheus,kali&theme=dark">
-    <img src="https://skillicons.dev/icons?i=ts,react,astro,tailwind,firebase,kotlin,py,docker,ubuntu,grafana,prometheus,kali&theme=light" alt="TypeScript, React, Astro, Tailwind, Firebase, Kotlin, Python, Docker, Ubuntu, Grafana, Prometheus e Kali Linux">
+    <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=ts%2Creact%2Castro%2Ctailwind%2Cfirebase%2Ckotlin%2Cpy%2Cdocker%2Cubuntu%2Cgrafana%2Cprometheus%2Ckali&theme=dark">
+    <img src="https://skillicons.dev/icons?i=ts%2Creact%2Castro%2Ctailwind%2Cfirebase%2Ckotlin%2Cpy%2Cdocker%2Cubuntu%2Cgrafana%2Cprometheus%2Ckali&theme=light" alt="TypeScript, React, Astro, Tailwind, Firebase, Kotlin, Python, Docker, Ubuntu, Grafana, Prometheus e Kali Linux">
   </picture>
 </p>
 
