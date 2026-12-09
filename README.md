@@ -47,6 +47,8 @@ Cursos: Introduction to Cybersecurity (Cisco), Criptografia e Segurança na Comu
 
 [lab-soc-crowdsec](https://github.com/GuiMillares/lab-soc-crowdsec) usa o servidor das rádios como laboratório de SOC. O servidor só aceita SSH por chave, e o CrowdSec e o fail2ban bloqueiam quem insiste. O Alloy e o Loki guardam os logs, o Grafana mostra tudo num painel e os ataques reais viram relatório, mapeados no MITRE ATT&CK. Num Hyper-V em casa, repito os ataques com o Kali contra um Ubuntu para ver o que cada ferramenta pega.
 
+O lab explicado passo a passo, com os prints do painel, está no meu portfólio: [SOC numa VPS de produção](https://guimillares.github.io/portfolio/labs/soc-vps-crowdsec/).
+
 <!-- lab:inicio -->
 Relatório mais recente: [Tipos de ataque na VPS: 19/11 a 06/12/2026](https://github.com/GuiMillares/lab-soc-crowdsec/blob/HEAD/relatorios/tipos-de-ataque-2026-11-19-a-12-06.md)
 
